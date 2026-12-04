@@ -1,10 +1,12 @@
 import HomeRouter from '../modules/home/home.routes.js';
 import diagRouter from '../modules/diagnostics/diagnostics.routers.js';
 import UsersRouter from '../modules/users/users.routes.js';
+import ProjectsRouter from '../modules/projects/projects.routes.js'; // ⭐
 
 const domainRoutes = [
-  { basePath: '/', router: HomeRouter },
-  { basePath: '/users', router: UsersRouter },
+  { basePath: '/', router: HomeRouter, enabled: true },
+  { basePath: '/users', router: UsersRouter, enabled: true },
+  { basePath: '/projects', router: ProjectsRouter, enabled: true }, // ⭐
   {
     basePath: '/',
     router: diagRouter,
