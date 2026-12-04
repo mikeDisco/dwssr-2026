@@ -4,6 +4,7 @@
   "editor.tabSize": 2,
   "editor.insertSpaces": true,
   "editor.codeActionsOnSave": {
-  "source.fixAll": "always"
-}
+    "source.fixAll": "always"
+  },
+  "css.lint.unknownAtRules": "ignore"
 }

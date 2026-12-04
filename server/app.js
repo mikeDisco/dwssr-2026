@@ -24,7 +24,6 @@ import morgan from 'morgan';
 // Imports para crear dirname
 import { fileURLToPath } from 'node:url';
 
-// Importan las rutas de la aplicacion
 // Importamos la función para agregar rutas a la aplicación
 import  addRoutes  from '#routes/index.js';
 

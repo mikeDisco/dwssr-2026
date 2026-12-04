@@ -1,20 +1,7 @@
 @import "tailwindcss";
-
-/* Linea que informa a Tailwind dónde están las vistas de la app */
+/* Establece la fuente de las clases */
 @source "../../server/views/**/*.hbs";
-
-body {
-  padding: 50px;
-  font-family: Arial, Helvetica, sans-serif;
-  font-size: 14px;
-}
-
-h1 {
-  color: #00aaff;                  /* Color azul celeste/brillante */
-  font-size: 3rem;                 /* Tamaño grande como la imagen */
-  font-weight: bold;               /* Negrita */
-  text-decoration: underline;      /* Subrayado */
-  text-decoration-color: #00aaff;  /* Línea de subrayado azul */
-  text-decoration-thickness: 4px;  /* Grosor de la línea */
-  margin-bottom: 12px;
+/* Importa el plugin de DaisyUI */
+@plugin "daisyui" {
+  themes: light --default, dark --prefersdark, cupcake;
 }
