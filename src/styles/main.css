@@ -3,5 +3,5 @@
 @source "../../server/views/**/*.hbs";
 /* Importa el plugin de DaisyUI */
 @plugin "daisyui" {
-  themes: light --default, dark --prefersdark, cupcake;
+  themes: emerald --default, dark --prefersdark, cupcake;
 }
